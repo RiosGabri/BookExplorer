@@ -1,0 +1,38 @@
+.app-shell {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: 2rem;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgb(245 230 205 / 70%), transparent 55%),
+    #f8f6f1;
+}
+
+.welcome {
+  max-width: 42rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  color: #806b4e;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.welcome h1 {
+  margin: 0;
+  color: #29251f;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.intro {
+  margin: 1.25rem 0 0;
+  color: #625a4f;
+  font-size: 1.125rem;
+}
