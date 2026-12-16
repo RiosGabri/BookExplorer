@@ -1,0 +1,34 @@
+:root {
+  color-scheme: light;
+
+  --color-canvas: #f5f2eb;
+  --color-surface: #fffdf8;
+  --color-surface-muted: #ece7da;
+  --color-text: #29251f;
+  --color-text-muted: #6b655a;
+  --color-border: #ded8cb;
+  --color-brand: #315b4c;
+  --color-brand-hover: #254639;
+  --color-accent: #bb7048;
+  --color-focus: #a44f2d;
+
+  --font-body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: Georgia, 'Times New Roman', serif;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1rem 2.5rem rgb(41 37 31 / 7%);
+  --content-width: 72rem;
+}

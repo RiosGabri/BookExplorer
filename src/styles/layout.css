@@ -1,0 +1,127 @@
+.app-layout {
+  display: flex;
+  min-height: 100svh;
+  flex-direction: column;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.site-header__inner {
+  display: flex;
+  width: min(100% - 3rem, var(--content-width));
+  min-height: 5.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-inline: auto;
+}
+
+.site-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.site-header__mark {
+  display: grid;
+  width: 2.75rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: var(--radius-md);
+  background: var(--color-brand);
+  color: var(--color-surface);
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+}
+
+.site-header__wordmark {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+.site-header__tagline {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.app-layout__body {
+  display: flex;
+  width: min(100% - 3rem, var(--content-width));
+  flex: 1;
+  flex-direction: column;
+  align-self: center;
+}
+
+.primary-navigation {
+  display: flex;
+  gap: var(--space-2);
+  padding-block: var(--space-5) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.primary-navigation__link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: var(--space-2) var(--space-5);
+  border-radius: var(--radius-pill);
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.primary-navigation__link:hover {
+  background: var(--color-surface-muted);
+  color: var(--color-text);
+}
+
+.primary-navigation__link.is-active {
+  background: var(--color-brand);
+  color: var(--color-surface);
+}
+
+.app-layout__main {
+  flex: 1;
+  padding-block: var(--space-5);
+}
+
+@media (max-width: 540px) {
+  .site-header__inner,
+  .app-layout__body {
+    width: min(100% - 2rem, var(--content-width));
+  }
+
+  .site-header__inner {
+    min-height: 4.75rem;
+  }
+
+  .site-header__tagline {
+    display: none;
+  }
+
+  .primary-navigation {
+    padding-block: var(--space-4) var(--space-3);
+  }
+
+  .primary-navigation__link {
+    flex: 1;
+    justify-content: center;
+    padding-inline: var(--space-3);
+  }
+
+  .app-layout__main {
+    padding-block: var(--space-4);
+  }
+}
